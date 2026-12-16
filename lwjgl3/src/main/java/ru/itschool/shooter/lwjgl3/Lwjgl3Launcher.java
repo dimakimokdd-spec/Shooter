@@ -19,6 +19,7 @@ public class Lwjgl3Launcher {
         Lwjgl3ApplicationConfiguration configuration = new Lwjgl3ApplicationConfiguration();
         configuration.setTitle("Dark Maze Shooter");
         configuration.useVsync(true);
+        configuration.setBackBufferConfig(8, 8, 8, 8, 16, 8, 0); // предпоследняя цифра 8 — это stencil buffer
         configuration.setForegroundFPS(Lwjgl3ApplicationConfiguration.getDisplayMode().refreshRate + 1);
         configuration.setWindowedMode(1280, 720);
         configuration.setWindowIcon("libgdx128.png", "libgdx64.png", "libgdx32.png", "libgdx16.png");

@@ -59,10 +59,10 @@ public class GameMap {
     }
 
     public Vector2 getRandomSpawnPoint() {
-        for (int i = 0; i < 200; i++) {
-            float rx = MathUtils.random(40f, MAP_WIDTH - 40f);
-            float ry = MathUtils.random(40f, MAP_HEIGHT - 40f);
-            if (!collidesWithWall(rx, ry, PLAYER_RADIUS + 6f)) {
+        for (int i = 0; i < 400; i++) {
+            float rx = MathUtils.random(24f, MAP_WIDTH - 24f);
+            float ry = MathUtils.random(24f, MAP_HEIGHT - 24f);
+            if (!collidesWithWall(rx, ry, PLAYER_RADIUS + 2f)) {
                 return new Vector2(rx, ry);
             }
         }
